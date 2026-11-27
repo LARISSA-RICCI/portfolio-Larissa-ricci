@@ -48,9 +48,10 @@ summary:active{background:#dca0ff20}.nav a[aria-current="location"]{background:#
 /* Legs, acompanhante visual dos cards de serviços. */
 .legs-avatar {
   position: relative;
-  flex: 0 0 clamp(46px, 13vw, 64px);
-  height: 49px;
-  margin-block: -10px;
+  --legs-size: clamp(74px, 14vw, 90px);
+  flex: 0 0 var(--legs-size);
+  height: var(--legs-size);
+  margin-block: -9px;
   opacity: 0;
   pointer-events: none;
   transition: opacity .18s ease;
