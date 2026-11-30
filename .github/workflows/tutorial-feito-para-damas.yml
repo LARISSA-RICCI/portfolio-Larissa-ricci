@@ -1,0 +1,49 @@
+name: Tutorial Linktree Feito para Damas
+on:
+  push:
+    branches: [tutorial-linktree-feito-para-damas-20261130]
+    paths:
+      - tutorial-render/**
+      - .github/workflows/tutorial-feito-para-damas.yml
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: LARISSA-RICCI/vitrine-digital-feito-para-damas
+          path: _salon
+          persist-credentials: false
+      - name: Preparar ferramentas de vídeo
+        run: |
+          npm install --prefix /tmp/fpd-video playwright
+          /tmp/fpd-video/node_modules/.bin/playwright install --with-deps chromium
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          curl --fail --location --retry 2 --output _catalogue.mp4 https://larissa-ricci.github.io/portfolio-Larissa-ricci/assets/tutorial-catalogo-feito-para-damas.mp4
+      - name: Gravar e verificar o tutorial completo
+        env:
+          NODE_PATH: /tmp/fpd-video/node_modules
+        run: |
+          node --check tutorial-render/record.cjs
+          node tutorial-render/record.cjs
+      - name: Salvar vídeo e comprovantes
+        if: always()
+        env:
+          GIT_TARGET_BRANCH: tutorial-linktree-feito-para-damas-20261130
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- deliverables
+          git commit -m 'Salva tutorial do Linktree Feito para Damas e verificação'
+          git push origin "HEAD:$GIT_TARGET_BRANCH"
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: Tutorial-Linktree-Feito-para-Damas
+          path: deliverables/
+          retention-days: 30
