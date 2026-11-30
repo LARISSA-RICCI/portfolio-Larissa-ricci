@@ -1,0 +1,57 @@
+{
+  "title": "Tutorial do Linktree Feito para Damas",
+  "duration_seconds": 75,
+  "width": 720,
+  "height": 1280,
+  "size_bytes": 3238184,
+  "source": "https://feito-para-damas-beleza.larissa2013ricci.chatgpt.site/",
+  "used_public_source_copy": false,
+  "steps": [
+    {
+      "step": 1,
+      "seconds": 5,
+      "caption": "Este é o Linktree da Feito para Damas. Aqui você encontra os serviços, os perfumes e os contatos do salão."
+    },
+    {
+      "step": 2,
+      "seconds": 5,
+      "caption": "Para falar com a equipe, toque em “Agendar pelo WhatsApp”. A conversa abre no aplicativo."
+    },
+    {
+      "step": 3,
+      "seconds": 7,
+      "caption": "Quer conhecer os cuidados? Toque em “Serviços”, no menu da parte de baixo."
+    },
+    {
+      "step": 4,
+      "seconds": 8,
+      "caption": "Abra uma categoria. Leia a descrição e use “Consultar esse serviço” para perguntar à equipe."
+    },
+    {
+      "step": 5,
+      "seconds": 6,
+      "caption": "Também há estética facial, unhas, pés e cabelos. Toque na categoria que deseja conhecer."
+    },
+    {
+      "step": 6,
+      "seconds": 7,
+      "caption": "Em “Onde estamos”, você vê endereço e horários. “Abrir no Maps” ajuda a traçar o caminho."
+    },
+    {
+      "step": 7,
+      "seconds": 5,
+      "caption": "O botão “Instagram” leva ao perfil do salão, com fotos, novidades e outros conteúdos."
+    },
+    {
+      "step": 8,
+      "seconds": 7,
+      "caption": "Na seção “Perfumes árabes”, toque em “Ver catálogo de perfumes”. O catálogo abre em PDF."
+    },
+    {
+      "step": 9,
+      "seconds": 5,
+      "caption": "No catálogo, escolha uma fragrância e toque no QR Code do rodapé. Veja agora como consultar um produto."
+    }
+  ],
+  "decode_verified": true
+}
